@@ -1,4 +1,4 @@
-# flutteryt
+# flutterApp
 
 A new Flutter project.
 
